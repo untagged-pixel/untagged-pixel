@@ -16,8 +16,10 @@ for desks that won't install it.
 | `entra-iam-governance-toolkit` | Read-only Conditional Access baselining and stale account audits |
 | `ad-helpdesk-password-reset` | Confirmation-gated AD reset over LDAPS |
 | `aws-identity-security-lab` | Least-privilege IAM design and CloudTrail role-assumption forensics |
-| `portable-fedora-environment` | Encrypted, hardware-independent Fedora environment with mirror backups |
-| `job-application-pipeline` | PowerShell evidence-ingestion pipeline |
+|  `portable-fedora-environment` | Encrypted, hardware-independent Fedora environment with mirror backups |
+
+| `windows-dfir-triage-toolkit` | Endpoint triage collection with escalation-ready artifact bundles |
+| `windows-workstation-baseline` | Hardening baseline with Apply/Status/Rollback and a written threat model |
 
 ## Conventions
 
